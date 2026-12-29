@@ -1,0 +1,17 @@
+section,series,metric,unit,value
+inference,CPU,reference,s,17.225276
+inference,GPU,cold,s,1.921065
+inference,GPU,warm_1,s,1.252914
+inference,GPU,warm_2,s,1.227916
+inference,GPU,warm_3,s,1.239683
+inference,CPU_GPU,max_absolute_difference,model_units,5.662441e-07
+depth,sample_1,cover_nonzero,percent,47.896
+depth,sample_1,background_nonzero,percent,98.468
+depth,sample_2,cover_nonzero,percent,37.183
+depth,sample_2,background_nonzero,percent,98.703
+depth,sample_3,cover_nonzero,percent,13.739
+depth,sample_3,background_nonzero,percent,97.544
+empty_scene,run_1,steps,count,200
+empty_scene,run_1,max_J2_instant_gap,deg,13.978
+empty_scene,run_2,steps,count,200
+empty_scene,run_2,max_J2_instant_gap,deg,11.922
